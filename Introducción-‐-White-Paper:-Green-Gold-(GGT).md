@@ -1,7 +1,3 @@
-White Paper: Green Gold (GGT)
-
-Introducción
-
 El proyecto Green Gold (GGT) busca revolucionar la industria de la minería artesanal en Colombia mediante la utilización de tecnologías blockchain y criptomonedas. A través de la inversión en minería artesanal, Green Gold no solo pretende ofrecer un retorno económico atractivo para los contribuyentes, sino también promover prácticas mineras sostenibles y mejorar la calidad de vida de las comunidades mineras, aprovechando un mercado que mueve más de 455 millones de dólares anuales. 
 
 Lo que buscamos con Green Gold es mejorar la calidad de vida de la población minera artesanal, aportar contribuciones para mejorar la sostenibilidad de esta actividad económica en los diferentes municipios de Boyacá y Cundinamarca. 
@@ -73,55 +69,6 @@ Conclusión
 Green Gold (GGT) representa una oportunidad única para los inversores interesados en la minería sostenible, el desarrollo comunitario y la innovación tecnológica. A través de este proyecto, buscamos transformar la industria de la minería artesanal en Colombia, promoviendo prácticas sostenibles y mejorando la calidad de vida de las comunidades mineras. Únete a nosotros en esta misión y sé parte del cambio con Green Gold.
 
 
-
-GREEN GOLD TOKENOMIC
-
-
-1.000.000.000 max supply
-
-Distribución
-
-40% preventa privada
-20% staking
-13% fundadores
-10% liquidez
-7% investigación y desarrollo 
-4% devs
-3% marketing
-2% estabilidad del token
-1% fundaciones y desarrollo programas sociales.
-
-
-
-PREVENTA PRIVADA: esta preventa la vamos a lanzar en 2 etapas.
-
-PREVENTA 1: lanzaremos un total de 25% de los tokens con un descuento del 50% del valor a salir en el mercado. Un periodo de vesting del 30% al momento de lanzar el token al mercado y el 70% en un periodo de distribución de 5 años. 
-
-PREVENTA 2: lanzaremos un total de 15% de los tokens con un descuento del 20% del valor a salir en el mercado. Con un periodo de vesting de 30% al momento de lanzar el token al mercado y el 70% en un periodo de distribución de 7 años.
-
-
-STAKING: esta cantidad de staking será las recompensas directas entre los holders de los tokens o proveedores de liquidez LP.
-
-FUNDADORES: este % estará disponible en un 3% al momento de lanzar el token y el otro 12% se ira liberando en un periodo de 10 años.
-
-INVESTIGACION Y DESARROLLO: estos tokens estarán disponibles en un 5% al momento de salida al mercado y el otro 10% se harán liberaciones periódicas de 0,1% mensual hasta que finalice su distribución.
-
-DEVS: el equipo de desarrollo tendrá un total de 0,5% al momento de lanzar al mercado y un 0.05 % de liberación mensual hasta completar su distribución total.
-
-MARKETING: esta cantidad de tokens la tendremos disponible con 1% al lanzamiento y el 4% liberado en un periodo de 2 años
-
-ESTABILIDAD DEL TOKEN: esta cantidad la tendremos siempre disponible con el fin de mantener el precio controlado contra los pump and dump.
-
-FUNDACION Y PROGRAMAS SOCIALES: esta cantidad estará bloqueada por un periodo de un año y luego se liberará 0.05% mensual hasta que finalice su distribución.
-
-
-VALOR DEL TOKEN EN EL MERCADO CON EL 10% DE LIQUIDEZ.
-
-
-VALOR DEL TOKEN PRESALE: 
-25% 0.001 objetivo de recolección 250k
-15% 0.0016 objetivo de recolección 300k
-10% LIQUIDEZ vs CAP INVERS 0.002    
 
 
 
